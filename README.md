@@ -49,3 +49,7 @@ AnyVolume.app/Contents/MacOS/AnyVolume --set 30 --device "DELL S3225QC"
 - Some TVs, docks, adapters and HDMI connections block monitor commands. Use Software Volume there.
 - With two identical monitors, AnyVolume can't tell them apart and won't send commands to either.
 - Monitor control uses private macOS calls, so a macOS update could break it.
+
+## License
+
+[MIT](LICENSE)
